@@ -24,21 +24,12 @@ static pv_porcupine_t *handle = NULL;
 static const int32_t NUM_KEYWORDS = 4;
 static const int32_t KEYWORD_MODEL_SIZES[] = {
         sizeof(DEFAULT_KEYWORD_ARRAY),
-        sizeof(PICOVOICE_KEYWORD_ARRAY),
-        sizeof(BUMBLEBEE_KEYWORD_ARRAY),
-        sizeof(ALEXA_KEYWORD_ARRAY)
 };
 static const void *KEYWORD_MODELS[] = {
         DEFAULT_KEYWORD_ARRAY,
-        PICOVOICE_KEYWORD_ARRAY,
-        BUMBLEBEE_KEYWORD_ARRAY,
-        ALEXA_KEYWORD_ARRAY
 };
 static const float SENSITIVITIES[] = {
         0.8f,
-        0.8f,
-        0.8f,
-        0.8f
 };
 
 static const char *KEYWORDS_NAME[] = {
